@@ -8,12 +8,12 @@ Open `index.html` directly in a browser, or serve the folder with any static fil
 
 ## Downloads
 
-The download buttons point to the latest release assets from the desktop app repository:
+The download buttons point to installer files committed with this website:
 
-- Windows: `https://github.com/bun781/etude-studio/releases/latest/download/reference-practice-windows.exe`
-- macOS: `https://github.com/bun781/etude-studio/releases/latest/download/reference-practice-mac.dmg`
+- Windows: `downloads/reference-practice-windows.exe`
+- macOS: `downloads/reference-practice-mac.dmg`
 
-Keep those filenames stable when publishing releases so the website does not need to change for every version.
+Keep those filenames stable when replacing installers so the website links do not need to change.
 
 ## Vercel
 
