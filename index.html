@@ -179,7 +179,8 @@
           </article>
           <article>
             <h3>macOS</h3>
-            <p>If macOS blocks an unsigned build, open System Settings &gt; Privacy &amp; Security and choose Open Anyway.</p>
+            <p>If macOS blocks an unsigned build, run this once in Terminal after dragging the app into Applications:</p>
+            <code>sudo xattr -rd com.apple.quarantine "/Applications/Reference Practice.app"</code>
           </article>
         </div>
       </section>
